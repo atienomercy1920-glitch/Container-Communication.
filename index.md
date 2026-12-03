@@ -148,7 +148,9 @@ However, if we connect the container to the isolated network, it should be able 
 ### Demonstration
 
 `docker network create isolated-network`; network creation.
+
 `docker run -d --name isolated-container --network isolated-network alpine sleep 3600` ; container in the isolated network.
+
 `docker exec container2 ping -c 3 isolated-container`; try to establish a connection from container2.
 
 ![isolated](isolatedcont.png)
