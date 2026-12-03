@@ -77,6 +77,8 @@ Now, we could automatically create this type of network using `docker compose up
 
 `sudo docker network create --driver bridge my-custom-network`
 
+![custom](customnet.png)
+
 `sudo docker network ls`
 
 ![networks](networks.png)
