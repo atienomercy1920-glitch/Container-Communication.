@@ -115,6 +115,8 @@ This information helps us troubleshoot network connectivity issues.
 
 `docker run -d --name container3 alpine sleep 3600`
 
+![conta3](container3create1.png)
+
 Now let's connect it to our custom network.
 
 `sudo docker network connect my-custom-network container3`
