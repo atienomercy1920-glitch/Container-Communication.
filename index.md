@@ -48,7 +48,7 @@ Let's now create two containers in a default bridge network.
 `sudo docker inspect container1 --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'`
 {% endraw %}
 
-This code tells Docker to check the NetworkSettings, check the containers attached to this network and output the IP address for container 1. The following code does the same but for container 2.
+This code tells Docker to check the NetworkSettings, check the containers attached to this network and output the IP address for container1. The following code does the same but for container2.
 
 {% raw %}
 `sudo docker inspect container2 --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'`
