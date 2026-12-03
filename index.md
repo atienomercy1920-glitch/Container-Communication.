@@ -44,12 +44,10 @@ Let's now create two containers in a default bridge network.
 
 ![run](dockerrun.png)
 
-`sudo docker inspect container1 --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'`
+**`sudo docker inspect container1 --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'`**
+This code tells Docker to check the NetworkSettings, check the containers attached to this network and output the IP address for container 1. The following code does the same but for container 2.
 
-+ This code tells Docker to check the NetworkSettings, check the containers attached to this network and output the IP address for container 1. The following code does the same but for container 2.
-
-`sudo docker inspect container2 --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'`
-
+**`sudo docker inspect container2 --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'`**
 We shall now test whether the two containers can communicate.
 
 We'll tell Docker run a ping command from inside container 2 (source) and send 3 requests to container 1(destination) using it's IP.
